@@ -40,7 +40,9 @@
     --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
-* {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
@@ -128,7 +130,8 @@ header {
     padding: 0.5rem 0;
 }
 
-.nav-menu a:hover, .nav-menu a.active {
+.nav-menu a:hover,
+.nav-menu a.active {
     color: var(--primary);
 }
 
@@ -155,21 +158,6 @@ header {
     gap: 3rem;
     align-items: center;
     overflow: hidden;
-}
-
-.badge {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 6px 16px;
-    background-color: #e0e7ff;
-    color: var(--primary);
-    border-radius: var(--radius-full);
-    font-size: 0.85rem;
-    font-weight: 700;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    margin-bottom: 1.5rem;
 }
 
 .hero-title {
@@ -214,11 +202,11 @@ header {
 }
 
 .robot-card {
-    background: transparent; /* Supprime le fond blanc si tu veux qu'elle prenne toute la largeur sans cadre restreint */
+    background: transparent;
     border: none;
     box-shadow: none;
     width: 100%;
-    max-width: 550px; /* Augmente la largeur maximale de la carte */
+    max-width: 550px;
     margin: 0 auto;
     display: flex;
     justify-content: center;
@@ -228,10 +216,11 @@ header {
 .robot-card img {
     width: 100%;
     height: auto;
-    max-height: 480px; /* Permet à l'image d'être beaucoup plus grande */
+    max-height: 480px;
     object-fit: contain;
     animation: float 4s ease-in-out infinite;
 }
+
 @keyframes float {
     0%, 100% { transform: translateY(0px); }
     50% { transform: translateY(-8px); }
@@ -282,18 +271,15 @@ header {
     padding: 1.25rem 1.5rem;
     background-color: var(--bg-body);
     border-radius: var(--radius-md);
-    border-left: 4px solid var(--primary);
+    border: 1px solid #e2e8f0;
     margin-bottom: 1.25rem;
     transition: var(--transition);
 }
 
 .effect-box:hover {
     transform: translateX(4px);
+    border-color: #cbd5e1;
 }
-
-.effect-box.disparition { border-left-color: var(--disparition-color); }
-.effect-box.transformation { border-left-color: var(--transformation-color); }
-.effect-box.emergence { border-left-color: var(--emergence-color); }
 
 .effect-box strong {
     display: block;
@@ -301,6 +287,10 @@ header {
     color: var(--text-main);
     margin-bottom: 0.25rem;
 }
+
+.effect-box.disparition strong { color: var(--disparition-color); }
+.effect-box.transformation strong { color: var(--transformation-color); }
+.effect-box.emergence strong { color: var(--emergence-color); }
 
 .effect-box p {
     font-size: 0.95rem;
@@ -353,7 +343,7 @@ header {
 .video-container {
     position: relative;
     width: 100%;
-    padding-bottom: 56.25%; /* Ratio 16:9 */
+    padding-bottom: 56.25%;
     background: #000;
 }
 
@@ -444,22 +434,7 @@ header {
     justify-content: space-between;
     transition: var(--transition);
     box-shadow: var(--shadow-sm);
-    position: relative;
-    overflow: hidden;
 }
-
-.traj-card::before {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 6px;
-    height: 100%;
-}
-
-.traj-card.disparition::before { background-color: var(--disparition-color); }
-.traj-card.transformation::before { background-color: var(--transformation-color); }
-.traj-card.emergence::before { background-color: var(--emergence-color); }
 
 .traj-card:hover {
     transform: translateY(-4px);
@@ -477,7 +452,7 @@ header {
 .traj-num {
     font-size: 2rem;
     font-weight: 800;
-    opacity: 0.4;
+    opacity: 0.55;
     font-variant-numeric: tabular-nums;
     transition: transform 0.3s ease;
 }
@@ -598,30 +573,45 @@ footer {
         grid-template-columns: 1fr;
         text-align: center;
     }
+    .media-grid {
+        grid-template-columns: 1fr;
+    }
     .bullet-item { justify-content: center; }
 }
+
 /* Ajustements spécifiques pour mobile (iPhone, etc.) */
 @media screen and (max-width: 768px) {
-    /* Empiler le logo et le menu proprement l'un au-dessus de l'autre */
     .header-bar, .header-container {
         flex-direction: column !important;
         align-items: center !important;
         gap: 12px;
         padding: 10px !important;
+        height: auto !important;
     }
-    
-    /* Centrer les liens du menu et leur permettre de passer à la ligne si besoin */
+
     .nav-menu {
         flex-wrap: wrap;
         justify-content: center;
-        gap: 8px;
+        gap: 8px 16px;
         padding: 0;
         margin: 0;
     }
 
-    /* Réduire légèrement la taille du grand titre pour qu'il rentre bien en largeur */
     .hero-title {
         font-size: 1.8rem !important;
         line-height: 1.2;
+    }
+
+    .traj-card {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+        padding: 1.5rem;
+    }
+
+    .traj-card-inner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
     }
 }
