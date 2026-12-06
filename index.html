@@ -1,20 +1,32 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+    <!-- Encodage UTF-8 bech les accents (é, è, à, ç) w les caractères yetqraw s7i7 -->
     <meta charset="UTF-8">
+    <!-- Viewport darouri lel responsive : ykhalli l'affichage yetaqlem m3a largeur l'écran (mobile / tablette) -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titre elli yodhhor fi l'onglet mta3 el navigateur -->
     <title>IA & Métiers | L'impact de l'IA sur l'emploi</title>
+    <!-- Lien vers le fichier CSS principal mta3 page l'accueil -->
     <link rel="stylesheet" href="style-index.css">
-    <link rel="icon" type="jpeg" href="iconpweb.jpg">
+    <!-- Icône mta3 l'onglet (favicon) -->
+    <link rel="icon" type="image/jpeg" href="iconpweb.jpg">
 </head>
 <body>
+    <!-- =====================================================================
+         1. HEADER & NAVIGATION PRINCIPALE
+         Fih logo w esm el projet 3al ysar, w menu mta3 les pages 3al imin.
+         ===================================================================== -->
     <header>
         <div class="header-bar">
+            <!-- Lien vers la page d'accueil m3a logo w nom du site -->
             <a href="index.html" class="brand">
                 <img src="Logo pweb.jpg" alt="Logo IA & Métiers" class="brand-logo"> IA & Métiers
             </a>
+            <!-- Navigation principale entre les 4 pages du site -->
             <nav>
                 <ul class="nav-menu">
+                    <!-- Classe "active" tbayyen ennou hedhi hia l'page l'7aliya -->
                     <li><a href="index.html" class="active">Accueil</a></li>
                     <li><a href="disparition.html">Disparition</a></li>
                     <li><a href="transformation.html">Transformation</a></li>
@@ -24,32 +36,45 @@
         </div>
     </header>
 
+    <!-- =====================================================================
+         2. HERO SECTION (PRÉSENTATION PRINCIPALE)
+         3al ysar : titre principal, résumé w bouton ; 3al imin : taswira mta3 el robot.
+         ===================================================================== -->
     <section class="hero-section">
         <div class="hero-content">
-            <div class="badge">🤖 LE TRAVAIL À L'ÈRE DE L'IA</div>
+            <!-- Grand titre : "highlight" y3ti dégradé mloun lel kelma "reconfigure" -->
             <h1 class="hero-title">L'Intelligence Artificielle <span class="highlight">reconfigure</span> le monde du travail</h1>
             <p class="hero-description">Disparition, transformation, émergence : découvrez comment l'automatisation redéfinit les compétences de demain.</p>
+            <!-- Lien ancre (#trajectoires) yehbet direct lel section mta3 les catégories -->
             <a href="#trajectoires" class="btn-primary">Explorer les métiers →</a>
         </div>
+        <!-- Bloc mta3 taswira mta3 el robot (t'flotti b @keyframes float fi CSS) -->
         <div class="robot-card">
             <img src="robot.jpg" alt="Robot IA">
         </div>
     </section>
 
+    <!-- =====================================================================
+         3. ANALYSE DU MARCHÉ (LES 3 AXES D'IMPACT)
+         Koul "effect-box" 3andha classe t3abber 3la axe (disparition, transformation, emergence).
+         ===================================================================== -->
     <section class="analysis-container">
         <div class="analysis-left">
             <span class="section-tag">ANALYSE DU MARCHÉ</span>
             <h2>L'impact grandissant des technologies émergentes sur le travail</h2>
             <p>Portée par la maturité de l'apprentissage profond, l'IA générative transforme l'organisation industrielle et administrative à travers trois axes :</p>
             
+            <!-- Axe 1 : déclin ciblé -->
             <div class="effect-box disparition">
                 <strong>1. Le déclin ciblé</strong>
                 <p>Prise en charge autonome des flux administratifs et du traitement systématique.</p>
             </div>
+            <!-- Axe 2 : augmentation des compétences -->
             <div class="effect-box transformation">
                 <strong>2. L'augmentation des compétences</strong>
                 <p>Évolution des professions vers un modèle de synergie et d'assistance cognitive.</p>
             </div>
+            <!-- Axe 3 : nouveaux horizons -->
             <div class="effect-box emergence">
                 <strong>3. Les nouveaux horizons</strong>
                 <p>Naissances de rôles inédits autour de l'éthique, des données et de l'ingénierie.</p>
@@ -57,6 +82,10 @@
         </div>  
     </section>
 
+    <!-- =====================================================================
+         4. SECTION MULTIMÉDIA (VIDÉOS YOUTUBE + VIDÉO LOCALE)
+         Grille mta3 2 vidéos YouTube l'fouq + vidéo locale (videoai.mp4) louta.
+         ===================================================================== -->
     <section class="media-section">
         <div class="container">
             <div class="media-header">
@@ -66,8 +95,12 @@
                     Approfondissez le sujet grâce à nos sélections vidéo et démonstrations sur l'avenir professionnel de l'IA.
                 </p>
             </div>
+
+            <!-- Grille mta3 2 cartes vidéo côte à côte -->
             <div class="media-grid">
+                <!-- Vidéo YouTube 1 -->
                 <div class="video-card">
+                    <!-- .video-container y7afedh 3la ratio 16:9 -->
                     <div class="video-container">
                         <iframe src="https://www.youtube.com/embed/vLMw5eEVQ-g" title="IA et travail : menace ou opportunité pour le monde de l’emploi ?" allowfullscreen></iframe>
                     </div>
@@ -76,6 +109,8 @@
                         <p class="video-desc">Une analyse approfondie sur les transformations structurelles et les défis éthiques imposés par l'intelligence artificielle dans nos entreprises.</p>
                     </div>
                 </div>
+
+                <!-- Vidéo YouTube 2 -->
                 <div class="video-card">
                     <div class="video-container">
                         <iframe src="https://www.youtube.com/embed/ykQu4kTO9k8" title="L'IA va-t-elle bouleverser le marché du travail ?" allowfullscreen></iframe>
@@ -86,12 +121,15 @@
                     </div>
                 </div>
             </div>
+
+            <!-- Bloc mta3 vidéo locale hébergée m3a el projet (videoai.mp4) -->
             <div class="local-video-wrapper">
                 <div class="local-video-title-bar">
-                     <span>Démonstration : L'Impact de l'IA sur l'Emploi en Action</span>
+                    <span>Démonstration : L'Impact de l'IA sur l'Emploi en Action</span>
                 </div>
                 <div class="video-card">
                     <div class="video-container">
+                        <!-- "controls" ya3ti les boutons play / pause / volume / plein écran -->
                         <video controls>
                             <source src="videoai.mp4" type="video/mp4">
                             Votre navigateur ne supporte pas la lecture de vidéos.
@@ -102,17 +140,24 @@
         </div>
     </section>
 
+    <!-- =====================================================================
+         5. SECTION TRAJECTOIRES (ACCÈS AUX 3 PAGES DÉDIÉES)
+         Id "trajectoires" ykhalli el bouton mta3 el hero yehbet hné direct.
+         ===================================================================== -->
     <section class="trajectories-container" id="trajectoires">
         <span class="section-tag">EXPLOREZ LES CATÉGORIES</span>
         <h2>Choisissez votre trajectoire</h2>
         
         <div class="trajectories-grid">
+            <!-- Carte 01 : Disparition -->
             <div class="traj-card disparition">
+                <!-- .traj-card-inner yregroupi el raqam w el contenu 3al ysar -->
                 <div class="traj-card-inner">
                     <span class="traj-num">01</span>
                     <div>
                         <h3>Métiers en voie de disparition</h3>
                         <p>Tâches prises en charge par les assistants automatisés.</p>
+                        <!-- Les "pills" ya3tiw amthla sghar 3la l'catégorie -->
                         <div class="pill-list">
                             <span class="pill">Saisie automatisée</span>
                             <span class="pill">Téléconseil</span>
@@ -122,6 +167,7 @@
                 <a href="disparition.html" class="btn-action">Explorer →</a>
             </div>
 
+            <!-- Carte 02 : Transformation -->
             <div class="traj-card transformation">
                 <div class="traj-card-inner">
                     <span class="traj-num">02</span>
@@ -137,6 +183,7 @@
                 <a href="transformation.html" class="btn-action">Explorer →</a>
             </div>
 
+            <!-- Carte 03 : Émergence -->
             <div class="traj-card emergence">
                 <div class="traj-card-inner">
                     <span class="traj-num">03</span>
@@ -154,6 +201,10 @@
         </div>
     </section>
 
+    <!-- =====================================================================
+         6. FOOTER (PIED DE PAGE & SOURCES OFFICIELLES)
+         3al ysar : logo w nom du site ; 3al imin : liens vers les sources externes.
+         ===================================================================== -->
     <footer>
         <div class="container footer-grid">
             <div class="footer-brand">
@@ -166,6 +217,7 @@
             <div class="footer-sources">
                 <span>Sources & Références :</span>
                 <div class="source-links">
+                    <!-- target="_blank" y7ell el lien fi onglet jdid, rel="noopener" y7mi el page l'7aliya -->
                     <a href="https://www.imf.org/" target="_blank" rel="noopener">Rapport FMI</a>
                     <a href="https://www.weforum.org/" target="_blank" rel="noopener">Forum Économique Mondial</a>
                     <a href="https://www.oecd.org/" target="_blank" rel="noopener">Études OCDE</a>
