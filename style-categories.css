@@ -293,7 +293,7 @@ header {
     margin-bottom: 0.5rem;
 }
 
-.stat-val.red { color: var(--risk-color); }
+ }
 
 .stat-lbl {
     font-size: 0.95rem;
